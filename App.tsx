@@ -1,20 +1,33 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from 'react'
+import { Text, View } from 'react-native'
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { Ejercicio1Screen } from './src/screen/Ejercicio1Screen';
+//import { Pantalla1Screen } from './src/screen/Pantalla1Screen';
+//import { Pantalla2Screen } from './src/screen/Pantalla2Screen';
+import { Pantalla3Screen } from './src/screen/Pantalla3Screen';
+//import { Pantalla4Screen } from './src/screen/Pantalla4Screen';
+//import { Pantalla5Screen } from './src/screen/Pantalla5Screen';
+//import { Pantalla6Screen } from './src/screen/Pantalla6Screen';
+//import { Pantalla7Screen } from './src/screen/Pantalla7Screen';
+//import { Pantalla8Screen } from './src/screen/Pantalla8Screen';
+//import { Pantalla9Screen } from './src/screen/Pantalla9Screen';
 
-export default function App() {
+
+export const App = () => {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
+    <SafeAreaView style={{ flex: 1 }}>
+      {/* <Ejercicio1Screen/> */}
+      {/* <Pantalla1Screen/> */}
+      {/* <Pantalla2Screen /> */}
+      <Pantalla3Screen />
+      {/* <Pantalla4Screen /> */}
+      {/* <Pantalla5Screen /> */}
+      {/* <Pantalla6Screen /> */}
+      {/* <Pantalla7Screen /> */}
+      {/* <Pantalla8Screen /> */}
+      {/* <Pantalla9Screen /> */}
+    </SafeAreaView>
+  )
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App;
